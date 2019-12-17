@@ -34,12 +34,6 @@ To checkout an existing branch select it from the branch dropdown above
 
 ![image](https://user-images.githubusercontent.com/5811956/71011927-8db55d00-20ee-11ea-8afa-f5d0cca26139.png)
 
-Then make sure you have the latest edits by running
-
-`git pull origin existing-branch`
-
-![image](https://user-images.githubusercontent.com/5811956/71007075-ad488780-20e6-11ea-95df-3cb1ad8ade3f.png)
-
 ### Edit file locally
 
 1. Open/import the file you wish to update in/to your favourite editor (eg MS Excel for small changes, text editor for replacing entire file)
