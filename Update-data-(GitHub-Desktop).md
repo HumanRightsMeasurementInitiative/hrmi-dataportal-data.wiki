@@ -2,8 +2,11 @@
 
 The prerequisite is to have GitHub Desktop installed (available for Windows and Mac) from [here](https://desktop.github.com/). Please also refer to the [online help](https://help.github.com/en/desktop/contributing-to-projects).
 
+---
 
 ### Open GitHub Desktop and log in using your GitHub credentials
+
+---
 
 ### Get a local copy of the repository
 _Skip this step if you already have a local copy_
@@ -16,6 +19,8 @@ To _clone_ (make a local copy) the repository click the "Clone a repository from
 
 ![image](https://user-images.githubusercontent.com/5811956/71011442-b12bd800-20ed-11ea-872d-7d2fa8e05941.png)
 
+---
+
 ### Create a new 'update branch' (if not already present)
 _Skip this step if new branch is already present_
 
@@ -27,6 +32,8 @@ Then enter a descriptive branch name (without white spaces) and click "Create Br
 
 GitHub Desktop will automatically select the newly created branch
  
+---
+
 ### Checkout update branch (if already present) 
 _Skip this step if you just created the branch_
 
@@ -34,11 +41,17 @@ To checkout an existing branch select it from the branch dropdown above
 
 ![image](https://user-images.githubusercontent.com/5811956/71011927-8db55d00-20ee-11ea-8afa-f5d0cca26139.png)
 
+---
+
 ### Edit file locally
 
 1. Open/import the file you wish to update in/to your favourite editor (eg MS Excel for small changes, text editor for replacing entire file)
 2. Edit file 
 3. Save file as CSV (.csv), ensuring to use 'Comma' as the CSV delimiter
+
+[[Update CSV files with Excel]]
+
+---
 
 ### Write change(s) in your local repository (a process called 'commit')
 
@@ -48,6 +61,8 @@ Back in GitHub Desktop you should see a list of changed files and the changes of
 
 To add these changes to your local repository enter a commit message and press the 'Commit to branch-name' button at the bottom.
 
+---
+
 ### Publish changes to remote repository
 
 If the branch has been newly created click "Publish branch"
@@ -56,6 +71,7 @@ If the branch has been newly created click "Publish branch"
 
 Otherwise click "Push origin" 
 
+---
 
 ### Submit a pull request 
 
