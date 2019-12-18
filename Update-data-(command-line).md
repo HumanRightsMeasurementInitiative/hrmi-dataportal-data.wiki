@@ -6,6 +6,8 @@ The prerequisite is to have git installed and available on the command line. On 
 
 ### Open git bash (or alternative command line editor) 
 
+This is assuming that your GitHub account has _write_ access to this repository. If not, you will be required to create your own fork of the repository, where you can make any updates, and from where you can create a _pull request_ just as you would do from a separate branch (see below). 
+
 ---
 
 ### Get a local copy of the repository
