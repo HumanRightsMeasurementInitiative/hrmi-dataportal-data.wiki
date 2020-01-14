@@ -61,7 +61,7 @@ Then make sure you have the latest edits by running
 
 ### Edit file locally
 
-1. Open/import the file you wish to update in/to your favourite editor
+1. Open/import the file you wish to update in/to your favourite editor (eg MS Excel)
 2. Edit file locally
 3. Save file as CSV (.csv), ensuring to use 'Comma' as the CSV delimiter
 
